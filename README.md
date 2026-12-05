@@ -1,0 +1,1 @@
+# ProgrammingStandardTypicalSolutions1C
